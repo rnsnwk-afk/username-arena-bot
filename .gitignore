@@ -1,0 +1,7 @@
+.env
+*.db
+*.db-*
+*.session
+__pycache__/
+.sessions/
+.bot_username
