@@ -4,9 +4,13 @@
 
 **Турниры юзернеймов в каналах: сетка битв, голосование подписчиков, автопостинг итогов.**
 
-![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 </div>
+
+<p align="center"><a href="https://t.me/UsernameArena6653bot"><img src="https://img.shields.io/badge/Живое_демо-@UsernameArena6653bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
+
+<p align="center"><b>Попробовать:</b> <a href="https://t.me/UsernameArena6653bot">@UsernameArena6653bot</a>. Подключи свой тестовый канал и создай турнир: бот сам опубликует сетку и голосования.</p>
 
 ## Как выглядит
 
