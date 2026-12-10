@@ -104,3 +104,7 @@ bot/
     ├── styler.py        # премиум-эмодзи в постах канала через Premium-аккаунт
     └── tg.py            # безопасные вызовы Telegram API
 ```
+
+---
+
+<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
