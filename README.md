@@ -1,22 +1,26 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="Username Arena — Турниры юзернеймов">
+  </picture>
+</p>
 
-# Username Arena
+<p align="center">
+  <a href="https://t.me/UsernameArena6653bot"><img src="docs/readme/demo-gold.svg" alt="Демо" width="105"></a> &nbsp;
+  <a href="#start"><img src="docs/readme/start.svg" alt="Запуск" width="112"></a>
+</p>
 
-**Турниры юзернеймов в каналах: сетка битв, голосование подписчиков, автопостинг итогов.**
+<p align="center"><strong>Турниры юзернеймов в каналах: сетка битв, голосование подписчиков, автопостинг итогов.</strong></p>
 
-[![tests](https://github.com/rnsnwk-afk/username-arena-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/username-arena-bot/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-
-</div>
-
-<p align="center"><a href="https://t.me/UsernameArena6653bot"><img src="https://img.shields.io/badge/Живое_демо-@UsernameArena6653bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
+<p align="center"><sub>Python · aiogram 3 · Telegram Stars · SQLite · <a href="LICENSE">MIT</a></sub></p>
 
 <p align="center"><b>Попробовать:</b> <a href="https://t.me/UsernameArena6653bot">@UsernameArena6653bot</a>. Подключи свой тестовый канал и создай турнир: бот сам опубликует сетку и голосования.</p>
 
-## Как выглядит
+## <a><img src="docs/readme/cup.svg" width="35" alt="" align="absmiddle"></a>Как выглядит
 
 <p align="center"><img src="docs/chat.png" width="380" alt="чат с ботом"></p>
 
-## Описание
+## <a><img src="docs/readme/cup.svg" width="35" alt="" align="absmiddle"></a>Описание
 
 Бот проводит турниры на выбывание между юзернеймами прямо в канале: участники встречаются парами, подписчики голосуют инлайн-кнопками, победители проходят дальше до финала, а бот объявляет чемпиона и награду.
 
@@ -55,7 +59,7 @@
 | Стаж подписки (опция) | `MIN_SUB_MINUTES`: подписавшиеся у бота на глазах голосуют только через N минут |
 | Прозрачность | В итоге битвы показано «🛡 снято N голосов», в логах записан каждый голос и каждое снятие |
 
-## Надёжность
+## <a><img src="docs/readme/shield.svg" width="35" alt="" align="absmiddle"></a>Надёжность
 
 | Проблема | Решение |
 |---|---|
@@ -66,7 +70,9 @@
 | Падение посреди подведения итогов | Победители матчей записываются сразу, повторное «Завершить этап» доводит этап до конца |
 | Случайная отмена | Отмена турнира только через подтверждение |
 
-## Запуск
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Запуск
 
 ```bash
 pip install -r requirements.txt
@@ -74,7 +80,7 @@ cp .env.example .env   # вписать BOT_TOKEN
 python -m bot.main
 ```
 
-## Тесты
+## <a><img src="docs/readme/check.svg" width="35" alt="" align="absmiddle"></a>Тесты
 
 ```bash
 python -m unittest -v tests.test_bracket      # логика сетки, без сети
@@ -107,4 +113,8 @@ bot/
 
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-gold.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[![tests](https://github.com/rnsnwk-afk/username-arena-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/username-arena-bot/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
